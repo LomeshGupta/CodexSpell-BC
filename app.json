@@ -1,0 +1,30 @@
+{
+  "id": "1cde2f11-f4ca-4a98-abc6-856aa3f9d3e2",
+  "name": "CodexSpell-Integration",
+  "publisher": "CodexSpell",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "24.0.0.0",
+  "idRanges": [
+    {
+      "from": 81000,
+      "to": 87000
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "13.0",
+  "features": ["NoImplicitWith"]
+}
